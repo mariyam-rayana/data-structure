@@ -1,0 +1,19 @@
+#include<stdio.h>
+#define MAX 32
+void add(int *set,int element)
+{
+*set |=(1<<element);
+}
+void removeElement(int *set,int element)
+{
+  *set &=~(1<<element);
+}
+int unionSet(int set1,int set2)
+{
+  return set1 & set2;
+}
+int differenceSet(int set1,int set2)
+{
+    return set1 & ~set2);
+}
+

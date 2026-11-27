@@ -1,0 +1,24 @@
+
+#include<stdio.h>
+#include<stdlib.h>
+#define MAX 100
+int graph[MAX][MAX];
+int visited[MAX];
+int n;
+
+void dfs(int start){
+     int  queue[MAX],front=0,rear=0;
+     visited start=1;
+     queue[rear++]=start;
+     print("bfs traversal:");
+     while(front<rear){
+       int u=queue[front++];
+        printf("%d",u);
+
+     for(int v=0;v<n;v++){
+     if(graph[vertex][v]&&!visited[v]){
+          visited start=1;
+     queue[rear++]=start;
+     print("bfs traversal:");
+
+  
